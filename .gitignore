@@ -1,0 +1,5 @@
+__pycache__/
+audio_cache/
+*.pyc
+gesture_model.joblib
+gesture_history_*.txt

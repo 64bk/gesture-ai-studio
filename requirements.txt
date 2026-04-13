@@ -1,0 +1,4 @@
+scikit-learn
+gTTS
+playsound==1.2.2
+joblib
